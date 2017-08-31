@@ -1,4 +1,4 @@
-Welcome to the TallerIntegracion3 wiki!
+* Welcome to the TallerIntegracion3 wiki!
 
 
 Para corre laravel deben tener php >= 7.0.0 y ejecutar este comando en el directorio del proyecto:
@@ -19,11 +19,11 @@ La documentación está en inglés pero está buenisima, les dejo el link.
 
 Las versiones que trabajaremos para que tengan en su PC serán:
 
-Php     >= 7.0.0
-Laravel    5.0.* LTS
-Postgres   3 o 4
-jQuery     ...
-Bootstrap  ...
-...
+* Php     >= 7.0.0
+* Laravel    5.0.* LTS
+* Postgres   3 o 4
+* jQuery     ...
+* Bootstrap  ...
+* ...
 
 
