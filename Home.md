@@ -1,9 +1,6 @@
 * Welcome to the TallerIntegracion3 wiki!
 
 
-Para corre laravel deben tener php >= 7.0.0 y ejecutar este comando en el directorio del proyecto:
->php artisan serve
-
 Pueden revisar si tienen la ultima versión de php:
 >php -v
 
@@ -12,6 +9,14 @@ si no la tuviesen actualicen su XAMPP o busquen una forma de actualizarlo.
 Para que la conexión a la base funcione deben des-comentar lo siguiente en su archivo c:/xampp/php/php.ini:
 
 ![Necesitan ese .dll](http://pillan.inf.uct.cl/~mmunoz/Screenshot_346.png)
+
+Deben bajar composer desde getcomposer.org versión windows  luego activan cuando instalen activen modo desarrollador. siguiente, siguiente, siguiente. Luego dentro de la carpeta principal del proyecto:
+
+>composer update 
+
+Para corre laravel deben tener php >= 7.0.0 y ejecutar este comando en el directorio del proyecto:
+>php artisan serve
+
 
 Luego en otra consola y en el directorio prueben si funciono correctamente con:
 >php artisan migrate
