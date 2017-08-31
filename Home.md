@@ -10,6 +10,7 @@ Pueden revisar si tienen la ultima versión de php:
 si no la tuviesen actualicen su XAMPP o busquen una forma de actualizarlo.
 
 Para que la conexión a la base funcione deben des-comentar lo siguiente en su archivo c:/xampp/php/php.ini:
+
 ![Necesitan ese .dll](http://pillan.inf.uct.cl/~mmunoz/Screenshot_346.png)
 
 Luego en otra consola y en el directorio prueben si funciono correctamente con:
