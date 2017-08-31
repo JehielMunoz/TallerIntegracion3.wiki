@@ -5,6 +5,7 @@ Para corre laravel deben tener php >= 7.0.0 y ejecutar este comando en el direct
 >php artisan serve
 Para que la conexión a la base funcione deben des-comentar lo siguiente en su archivo php.ini:
 ![Necesitan ese .dll](http://pillan.inf.uct.cl/~mmunoz/Screenshot_346.png)
+
 Luego en otra consola y en el directorio prueben si funciono correctamente con:
 >php artisan migrate
 debería salir algo así:
