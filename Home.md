@@ -6,7 +6,7 @@ Pueden revisar si tienen la ultima versión de php:
 
 si no la tuviesen actualicen su XAMPP o busquen una forma de actualizarlo.
 
-Para que la conexión a la base funcione deben des-comentar lo siguiente en su archivo c:/xampp/php/php.ini:
+Para que la conexión a la base funcione deben des-comentar lo siguiente en su archivo c:/xampp/php/php.ini o donde se encuentre la instalación de su php:
 
 ![Necesitan ese .dll](http://pillan.inf.uct.cl/~mmunoz/Screenshot_346.png)
 
@@ -14,7 +14,7 @@ Deben bajar composer desde getcomposer.org versión windows  luego activan cuand
 
 >composer update 
 
-Para corre laravel deben tener php >= 7.0.0 y ejecutar este comando en el directorio del proyecto:
+Para corre laravel deben tener php >= 7.0.0 y ejecutar este comando en el directorio del proyecto y su postgres corriendo con la configuración del archivo .env en el directorio del proyecto:
 >php artisan serve
 
 
