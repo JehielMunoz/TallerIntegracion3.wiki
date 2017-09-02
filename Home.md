@@ -1,6 +1,5 @@
 * Welcome to the TallerIntegracion3 wiki!
 
-
 Pueden revisar si tienen la ultima versión de php:
 >php -v
 
